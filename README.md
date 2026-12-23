@@ -72,6 +72,7 @@ A curated list of awesome open datasets and benchmarks in transportation researc
 - **[Songdo Vision OBB](https://doi.org/10.5281/zenodo.15050577)** — oriented bounding-box vehicle annotations for the Songdo Vision imagery.
 - **[Waymo Open Dataset](https://waymo.com/open/)** — richly annotated autonomous-driving trajectories.
 - **[I-24 MOTION](https://i24motion.org/data)** — long-horizon freeway trajectories from Tennessee's instrumented corridor.
+- **[LADDMS Stage-1](https://doi.org/10.5281/zenodo.16415608)** — 10 Hz multimodal trajectories from eight lidar systems in North Nashville, with post-encroachment-time measures; [full data](http://vu.edu/laddmspublic) and [sample code](https://github.com/Lab-Work/LADDMS_data_distribution/).
 - **[MiTra](https://opara.zih.tu-dresden.de/items/68482417-ddc5-40ac-885a-83124bd459e8)** — drone-based all-traffic-state freeway dataset collected near Milan.
 - **[TGSIM I-294](https://data.transportation.gov/Automobiles/Third-Generation-Simulation-Data-TGSIM-I-294-L1-Tr/7zjf-a4zf/about_data)** — third-generation simulation data for I-294 in Chicago.
 - **[Zen Traffic Data](https://zen-traffic-data.net/english/)** — extensive Japanese freeway sensor archive.
