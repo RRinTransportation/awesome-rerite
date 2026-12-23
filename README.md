@@ -148,9 +148,9 @@ _Still one of the hottest intersections between AI and transportation — here a
 
 ## How to Contribute?
 
-If you have a dataset or benchmark to contribute, you can:
+If you have a resource to contribute, you can:
 
-1. Open an [issue](https://github.com/RRinTransportation/awesome-rerite/issues)
+1. Use the [structured suggestion form](https://github.com/RRinTransportation/awesome-rerite/issues/new?template=suggest-resource.yml). Valid submissions can create a source pull request for human review; otherwise maintainers can review the issue.
 
 2. [Submit a pull request](https://github.com/RRinTransportation/awesome-rerite/pulls) (see the [contribution guidelines](https://github.com/RRinTransportation/awesome-rerite/blob/main/CONTRIBUTING.md))
 
