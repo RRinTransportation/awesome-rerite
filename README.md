@@ -30,6 +30,8 @@ A curated list of awesome open datasets and benchmarks in transportation researc
 ## Transportation Demand and Network Modeling
 
 ### Network & OD Data
+- **[NetOrigin public transportation network data](<https://github.com/jmanitz/NetOrigin/tree/master/data>)** — Athens metro and Göttingen bus network and delay data included in the NetOrigin R package \(Manitz et al\. 2017\)\.
+
 - **[Travel Forecasting, Explained](https://tfresource.org/)** — a community-maintained knowledge base for demand modeling; hat tip to [Greg Macfarlane](https://gregmacfarlane.github.io/).
 - **[Transportation Networks](https://github.com/bstabler/TransportationNetworks)** — curated benchmark city networks compiled by Ben Stabler.
 - **[MATSim Scenarios](https://github.com/matsim-scenarios)** — ready-to-run multi-agent transport scenarios for MATSim experiments.
