@@ -1,0 +1,52 @@
+name: Propose a submitted resource
+on:
+  issues:
+    types: [opened, edited]
+permissions:
+  contents: write
+  pull-requests: write
+concurrency:
+  group: resource-issue-${{ github.event.issue.number }}
+  cancel-in-progress: false
+jobs:
+  propose:
+    if: github.event.issue.state == 'open' && startsWith(github.event.issue.title, 'Resource suggestion:')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          persist-credentials: false
+      - name: Check for an existing proposal
+        id: existing
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+        run: |
+          count=$(gh pr list --state all --head "resource-issue-$ISSUE_NUMBER" --json number --jq 'length')
+          if [ "$count" -gt 0 ]; then echo "exists=true" >> "$GITHUB_OUTPUT"; fi
+      - name: Test generator
+        if: steps.existing.outputs.exists != 'true'
+        run: python3 -m unittest discover -s tests
+      - name: Validate and generate patch
+        if: steps.existing.outputs.exists != 'true'
+        id: patch
+        run: python3 scripts/suggestion.py
+      - name: Check patch
+        if: steps.patch.outputs.ready == 'true'
+        run: git diff --check
+      - name: Open proposal for human review
+        if: steps.patch.outputs.ready == 'true'
+        uses: peter-evans/create-pull-request@v7
+        with:
+          add-paths: README.md
+          branch: resource-issue-${{ github.event.issue.number }}
+          commit-message: "Propose resource from issue #${{ github.event.issue.number }}"
+          title: "Resource proposal from issue #${{ github.event.issue.number }}"
+          body: |
+            Closes #${{ github.event.issue.number }}
+
+            Generated from a public structured submission. Please review the resource, URL, license, duplicate status, description and placement. No automatic merge occurs.
+
+            Validation ran in [this workflow](${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}). Bot-created PR checks may require approval. After this source PR is merged, the existing website sync opens a separate PR for review.

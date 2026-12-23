@@ -22,3 +22,6 @@ jobs:
             exit 1
           fi
           git diff --check "$BASE_SHA" HEAD
+
+      - name: Test structured submissions
+        run: python3 -m unittest discover -s tests
