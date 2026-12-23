@@ -1,0 +1,30 @@
+name: Suggest a resource
+description: Suggest a dataset, benchmark, tool, or other resource for the list.
+title: "Suggestion: "
+body:
+  - type: input
+    id: resource
+    attributes:
+      label: Resource name
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Official URL
+      description: Link to the resource or its primary source.
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Description and suggested section
+      description: Briefly describe the resource, its access or license, and where it fits.
+    validations:
+      required: true
+  - type: checkboxes
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched the list for an existing entry.
+          required: true

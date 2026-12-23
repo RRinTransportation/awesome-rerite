@@ -1,0 +1,24 @@
+name: Check contributions
+on:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Check list and patch
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: |
+          test -s README.md
+          grep -Fq '## How to Contribute?' README.md
+          if grep -Eq '^(<<<<<<< |=======|>>>>>>> )' README.md; then
+            echo "Unresolved conflict markers in README.md"
+            exit 1
+          fi
+          git diff --check "$BASE_SHA" HEAD
