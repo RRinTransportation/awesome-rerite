@@ -2,6 +2,8 @@
 
 A curated list of awesome open datasets and benchmarks in transportation research.
 
+**[RL]** — reinforcement learning resources.
+
 ## Contents
 
 <div class="floating-toc" role="navigation" aria-label="Table of contents">
@@ -91,10 +93,10 @@ A curated list of awesome open datasets and benchmarks in transportation researc
 ## Traffic Control
 
 ### Freeway Traffic Control
-- **[Flow-Lite](https://github.com/mit-wu-lab/automatic_vehicular_control)** — lightweight sibling of [Flow](https://flow-project.github.io) without RLlib, ideal for rapid freeway controller prototyping. [Flow project repository](https://github.com/flow-project/flow).
+- **[Flow-Lite](https://github.com/mit-wu-lab/automatic_vehicular_control)** — lightweight sibling of [Flow](https://flow-project.github.io) without RLlib, ideal for rapid freeway controller prototyping. [Flow project repository](https://github.com/flow-project/flow). **[RL]**
 
 ### Urban Traffic Control
-- **[Intersection Zoo](https://github.com/mit-wu-lab/IntersectionZoo)** — ICLR 2025 benchmark for multi-agent eco-driving at signalized intersections. [Paper](https://openreview.net/forum?id=XoulHHQGFi).
+- **[Intersection Zoo](https://github.com/mit-wu-lab/IntersectionZoo)** — ICLR 2025 benchmark for multi-agent eco-driving at signalized intersections. [Paper](https://openreview.net/forum?id=XoulHHQGFi). **[RL]**
 
 
 ## Sensor Network
@@ -119,7 +121,7 @@ _General-purpose simulators that complement the DTA-focused resources above._
 - **[FleetPy](https://github.com/TUM-VT/FleetPy)** — open-source fleet simulation framework (seven-plus reference projects and counting!).
 
 ## Optimization
-- **[RL4CO](https://rl4co.readthedocs.io/en/latest/docs/content/intro/environments/)** — reinforcement-learning-for-combinatorial-optimization environments collected under one documented roof.
+- **[RL4CO](https://rl4co.readthedocs.io/en/latest/docs/content/intro/environments/)** — reinforcement-learning-for-combinatorial-optimization environments collected under one documented roof. **[RL]**
 
 ## Transportation and AI
 
