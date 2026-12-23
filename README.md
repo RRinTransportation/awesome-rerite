@@ -2,8 +2,6 @@
 
 A curated list of awesome open datasets and benchmarks in transportation research.
 
-**[RL]** — reinforcement learning resources.
-
 ## Contents
 
 <div class="floating-toc" role="navigation" aria-label="Table of contents">
@@ -159,6 +157,8 @@ If you have a resource to contribute, you can:
 3. Contact me via [email](junyi.ji@vanderbilt.edu)
 
 Changes merged here are synchronized to [rerite.org/awesome-rerite](https://rerite.org/awesome-rerite) through a reviewable website pull request.
+
+**[RL]** — reinforcement learning resources.
 
 ---
 Maintained by [Junyi Ji](https://www.jijunyi.com/), Views are my own.
