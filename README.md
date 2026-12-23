@@ -65,6 +65,8 @@ A curated list of awesome open datasets and benchmarks in transportation researc
 ## Traffic Dynamics
 
 ### Vehicle Trajectory Data
+- **[NGSIM I-80 re-extracted trajectories \(Coifman and Li, 2024\)](<https://buckeyemailosu-my.sharepoint.com/:f:/g/personal/coifman_1_osu_edu/EmFPLIBN8whEsgl7Xt5lNnsBxANgp2Vn-U_hGv9SVfAkBQ?e=W5bhog>)** — Coifman and Li's 2024 re-extraction of NGSIM I-80 trajectories includes all seven camera views and supersedes their earlier single-camera data\.
+
 
 - **[pNEUMA](https://open-traffic.epfl.ch/)** — large-scale drone capture over Athens for microscopic trajectory analysis.
 - **Songdo dataset** — paired [traffic](https://doi.org/10.5281/zenodo.13828384) and [vision](https://doi.org/10.5281/zenodo.13828408) releases documenting the Songdo smart-city corridor. [Traffic concept DOI](https://doi.org/10.5281/zenodo.13828383); [vision concept DOI](https://doi.org/10.5281/zenodo.13828407).
