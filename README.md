@@ -155,5 +155,7 @@ If you have a dataset or benchmark to contribute, you can:
 
 3. Contact me via [email](junyi.ji@vanderbilt.edu)
 
+Changes merged here are synchronized to [rerite.org/awesome-rerite](https://rerite.org/awesome-rerite) through a reviewable website pull request.
+
 ---
 Maintained by [Junyi Ji](https://www.jijunyi.com/), Views are my own.
