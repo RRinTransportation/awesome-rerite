@@ -146,6 +146,8 @@ _Still one of the hottest intersections between AI and transportation — here a
 - **[Markos Papageorgiou](http://www.dssl.tuc.gr/en/members/papageorgiou_cv.htm)** — start with this [InControl podcast episode](https://www.incontrolpodcast.com/1632769/episodes/17836860-ep36-markos-papageorgiou-traffic-control-theory-and-practice) for a tour of modern traffic control.
 
 ## Miscellaneous
+- **[Global CBTC Projects Database](<https://cbtcbook.com/resources/global-cbtc-projects-database/>)** — Chunjun Wang’s CSV covers 21 rail signalling projects and comparison cases, with a source for each milestone or scope so researchers can distinguish contract awards from passenger service dates, free to use and share with attribution\.
+
 - **[Optuna](https://optuna.org/)** — automatic hyperparameter optimization framework (thanks to [Alex Richardson](https://scholar.google.com/citations?user=BB-pmW0AAAAJ&hl=en) for the recommendation).
 - **[OSMnx Matplotlib animation](https://github.com/mikhailsirenko/osmnx-matplotlib-animation)** — visualize your personal mobility over urban networks.
 - **[Edge-bundling tool for regional mobility flow data](https://zenodo.org/records/14532548)** — high-impact flow visualizations for regional planning.
