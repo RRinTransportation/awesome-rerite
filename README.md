@@ -118,6 +118,7 @@ _General-purpose simulators that complement the DTA-focused resources above._
 ## Road Safety
 - **[Surrogate Safety Measures](https://github.com/Yiru-Jiao/SSMsOnPlane)** — open implementations of plane-based SSMs from [Yiru Jiao](https://github.com/Yiru-Jiao).
 - **[SHRP2NDS-BEVTR](https://github.com/Yiru-Jiao/BirdsEyeTrajectoryReconstructionSHRP2NDS)** — bird's-eye reconstructions of SHRP2 naturalistic driving data with crash/near-crash labels (also courtesy of Yiru).
+- **[AI4SaferRoads PH](https://github.com/xmpuspus/ai4saferroads-ph)** – compares posted limits with Safe System thresholds using OpenStreetMap road attributes in the Philippines. MIT code, CC BY 4.0 derived data and ODbL street data from OpenStreetMap contributors.
 
 ## Mobility Services
 - **[FleetPy](https://github.com/TUM-VT/FleetPy)** — open-source fleet simulation framework (seven-plus reference projects and counting!).
